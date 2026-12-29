@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Even and Odd Number Filter</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #ffffff;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+    }
+
+    .container {
+      background-color: #e9eef2;
+      padding: 25px;
+      margin-top: 60px;
+      border: 1px solid #cbd5e0;
+      border-radius: 5px;
+      width: 90%;
+      max-width: 650px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      color: #4a5568;
+      margin-top: 0;
+      margin-bottom: 18px;
+    }
+
+    .input-row {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    input[type="text"] {
+      flex: 1;
+      padding: 8px 10px;
+      font-size: 14px;
+      border: 1px solid #cbd5e0;
+      border-radius: 4px;
+      background-color: #f8fafc;
+    }
+
+    .error-msg {
+      color: #d9534f;
+      font-size: 13px;
+      min-height: 18px;
+      margin-bottom: 10px;
+    }
+
+    .button-group {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    button {
+      border: none;
+      padding: 8px 14px;
+      font-size: 13px;
+      border-radius: 4px;
+      cursor: pointer;
+      color: white;
+      transition: opacity 0.2s ease;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
+
+    .btn-add {
+      background-color: #2196f3;
+    }
+
+    .btn-even {
+      background-color: #2e8b57;
+    }
+
+    .btn-odd {
+      background-color: #f0ad4e;
+      color: #222222;
+    }
+
+    .btn-clear {
+      background-color: #d9534f;
+    }
+
+    /* स्टाईल केलेले बॉक्सेस */
+    .box {
+      border: 1px solid #cbd5e0;
+      border-radius: 4px;
+      background-color: #f8fafc;
+      margin-bottom: 15px;
+      overflow: hidden;
+    }
+
+    .box-header {
+      padding: 8px 12px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .header-blue {
+      background-color: #2196f3;
+      color: white;
+    }
+
+    .header-green {
+      background-color: #2e8b57;
+      color: white;
+    }
+
+    .header-yellow {
+      background-color: #f0ad4e;
+      color: #222222;
+    }
+
+    .box-content {
+      padding: 12px;
+      min-height: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 15px;
+      color: #2d3748;
+    }
+
+    .split-boxes {
+      display: flex;
+      gap: 15px;
+    }
+
+    .split-boxes .box {
+      flex: 1;
+      margin-bottom: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Even and Odd Number Filter</h2>
+
+    <div class="input-row">
+      <input type="text" id="numberInput" placeholder="Enter a whole number">
+      <button class="btn-add" id="addBtn">Add Number</button>
+    </div>
+
+    <div class="error-msg" id="errorMsg"></div>
+
+    <div class="button-group">
+      <button class="btn-even" id="showEvenBtn">Show Even</button>
+      <button class="btn-odd" id="showOddBtn">Show Odd</button>
+      <button class="btn-clear" id="clearBtn">Clear</button>
+    </div>
+
+    <div class="box">
+      <div class="box-header header-blue">Original Array</div>
+      <div class="box-content" id="originalDisplay"></div>
+    </div>
+
+    <div class="split-boxes">
+      <div class="box">
+        <div class="box-header header-green">Even Numbers</div>
+        <div class="box-content" id="evenDisplay"></div>
+      </div>
+
+      <div class="box">
+        <div class="box-header header-yellow">Odd Numbers</div>
+        <div class="box-content" id="oddDisplay"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

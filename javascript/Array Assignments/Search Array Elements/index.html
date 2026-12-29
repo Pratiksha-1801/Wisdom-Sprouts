@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search in an Array</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #ffffff;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+    }
+
+    .container {
+      background-color: #e9eef2;
+      padding: 25px;
+      margin-top: 60px;
+      border: 1px solid #cbd5e0;
+      border-radius: 5px;
+      width: 90%;
+      max-width: 550px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      color: #4a5568;
+      margin-top: 0;
+      margin-bottom: 20px;
+    }
+
+    .input-section {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    input[type="text"] {
+      padding: 8px 10px;
+      font-size: 14px;
+      border: 1px solid #cbd5e0;
+      border-radius: 4px;
+      width: 220px;
+      background-color: #f8fafc;
+    }
+
+    button {
+      background-color: #2196f3;
+      color: white;
+      border: none;
+      padding: 8px 14px;
+      font-size: 14px;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+
+    button:hover {
+      background-color: #0b7dda;
+    }
+
+    .array-display {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 15px;
+    }
+
+    .array-item {
+      background-color: #ffffff;
+      border: 1px solid #cbd5e0;
+      padding: 6px 12px;
+      border-radius: 4px;
+      font-size: 15px;
+      color: #2d3748;
+    }
+
+    .highlight {
+      background-color: #ffeb3b;
+      border-color: #fbc02d;
+      font-weight: bold;
+      color: #000000;
+    }
+
+    .message {
+      font-size: 16px;
+      color: #2d3748;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Search in an Array</h2>
+
+    <div class="input-section">
+      <input type="text" id="searchInput" placeholder="Enter car name (e.g., audi)">
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div class="array-display" id="arrayContainer"></div>
+
+    <div class="message" id="resultMessage"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

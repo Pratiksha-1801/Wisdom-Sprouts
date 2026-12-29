@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Marks Calculator</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #ffffff;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+    }
+
+    .container {
+      background-color: #e9eef2;
+      padding: 25px;
+      margin-top: 60px;
+      border: 1px solid #cbd5e0;
+      border-radius: 5px;
+      width: 90%;
+      max-width: 550px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      color: #4a5568;
+      margin-top: 0;
+      margin-bottom: 20px;
+    }
+
+    .input-section {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    input[type="number"] {
+      padding: 8px 10px;
+      font-size: 14px;
+      border: 1px solid #cbd5e0;
+      border-radius: 4px;
+      width: 220px;
+      background-color: #f8fafc;
+    }
+
+    button {
+      background-color: #2196f3;
+      color: white;
+      border: none;
+      padding: 8px 14px;
+      font-size: 14px;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+
+    button:hover {
+      background-color: #0b7dda;
+    }
+
+    .results {
+      border-top: 1px solid #cbd5e0;
+      padding-top: 15px;
+      color: #2d3748;
+      font-size: 15px;
+      line-height: 1.8;
+    }
+
+    .results p {
+      margin: 4px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Student Marks Calculator</h2>
+
+    <div class="input-section">
+      <input type="number" id="markInput" placeholder="Enter a mark">
+      <button id="addMarkBtn">Add Mark</button>
+      <button id="calculateBtn">Calculate</button>
+      <button id="resetBtn">Reset</button>
+    </div>
+
+    <div class="results" id="resultsSection">
+      <p>Total Marks: <span id="totalMarks">0</span></p>
+      <p>Average Marks: <span id="avgMarks">0.00</span></p>
+      <p>Highest Mark: <span id="highestMark">0</span></p>
+      <p>Lowest Mark: <span id="lowestMark">0</span></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

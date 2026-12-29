@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sort Names Alphabetically</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #ffffff;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+    }
+
+    .container {
+      background-color: #e9eef2;
+      padding: 25px;
+      margin-top: 60px;
+      border: 1px solid #cbd5e0;
+      border-radius: 5px;
+      width: 90%;
+      max-width: 550px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      color: #4a5568;
+      margin-top: 0;
+      margin-bottom: 20px;
+    }
+
+    .input-section {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    input[type="text"] {
+      padding: 8px 10px;
+      font-size: 14px;
+      border: 1px solid #cbd5e0;
+      border-radius: 4px;
+      width: 220px;
+      background-color: #f8fafc;
+    }
+
+    button {
+      background-color: #2196f3;
+      color: white;
+      border: none;
+      padding: 8px 14px;
+      font-size: 14px;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+
+    button:hover {
+      background-color: #0b7dda;
+    }
+
+    .name-display {
+      font-size: 16px;
+      color: #2d3748;
+      padding: 8px 4px;
+      border-radius: 4px;
+      min-height: 24px;
+      transition: background-color 0.2s ease;
+    }
+
+    .name-display:hover {
+      background-color: #dbeafe;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Sort Names Alphabetically</h2>
+
+    <div class="input-section">
+      <input type="text" id="nameInput" placeholder="Enter a name">
+      <button id="addNameBtn">Add Name</button>
+      <button id="sortBtn">Sort</button>
+      <button id="resetBtn">Reset</button>
+    </div>
+
+    <div class="name-display" id="nameDisplay"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
